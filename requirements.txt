@@ -1,0 +1,21 @@
+# 営業要約ツール 必要ライブラリ
+# インストール: pip install -r requirements.txt
+
+# GUI
+PyQt5>=5.15.0
+
+# HTTP通信（Gemini API）
+requests>=2.25.0
+
+# 音声録音
+sounddevice>=0.4.6
+scipy>=1.10.0
+
+# 音声認識（Whisper）
+openai-whisper>=20231117
+
+# macOS用（自動インストールされる場合あり）
+# pyobjc-core>=9.0
+# pyobjc-framework-ApplicationServices>=9.0
+# pyobjc-framework-Cocoa>=9.0
+# pyobjc-framework-Quartz>=9.0
